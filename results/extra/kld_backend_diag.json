@@ -1,0 +1,93 @@
+{
+ "note": "Chẩn đoán cửa 1: cùng file quant, khác backend. Qwen3-1.7B, -c 512, 8 chunk, llama.cpp b12977 Vulkan, GTX 1650 driver 497.17 (int dot: 0, matrix cores: none). Base CPU = llama-perplexity --device none trên BF16.",
+ "rows": [
+  {
+   "run": "run1 (steps/3_quant.py lần 1): base Vulkan f16 on · quant Vulkan f16 on",
+   "base": "Qwen3-1.7B-BF16.kld",
+   "backend": "Vulkan f16 on",
+   "quant": "Q4_K_M",
+   "mean_kld": 0.021544,
+   "same_top_pct": 85.637,
+   "ppl_ratio": 1.019694,
+   "sec_per_pass": null,
+   "log": "results/extra/quant-run1-vulkan-base.json"
+  },
+  {
+   "run": "run1 (steps/3_quant.py lần 1): base Vulkan f16 on · quant Vulkan f16 on",
+   "base": "Qwen3-1.7B-BF16.kld",
+   "backend": "Vulkan f16 on",
+   "quant": "Q8_0",
+   "mean_kld": 0.005403,
+   "same_top_pct": 88.922,
+   "ppl_ratio": 1.007889,
+   "sec_per_pass": null,
+   "log": "results/extra/quant-run1-vulkan-base.json"
+  },
+  {
+   "run": "run1 (steps/3_quant.py lần 1): base Vulkan f16 on · quant Vulkan f16 on",
+   "base": "Qwen3-1.7B-BF16.kld",
+   "backend": "Vulkan f16 on",
+   "quant": "BF16",
+   "mean_kld": 0.0,
+   "same_top_pct": 99.951,
+   "ppl_ratio": 1.000803,
+   "sec_per_pass": null,
+   "log": "results/extra/quant-run1-vulkan-base.json"
+  },
+  {
+   "run": "CPU Q8_0 (--device none) vs base Vulkan",
+   "base": "Qwen3-1.7B-BF16.kld",
+   "backend": "CPU",
+   "quant": "Q8_0",
+   "mean_kld": 0.002645,
+   "same_top_pct": 96.667,
+   "ppl_ratio": 1.003742,
+   "sec_per_pass": 36.58,
+   "log": "results/logs/kld-cpu-Q8_0.log"
+  },
+  {
+   "run": "Vulkan(f16 on) BF16 vs base CPU",
+   "base": "Qwen3-1.7B-BF16-cpu.kld",
+   "backend": "Vulkan f16 on",
+   "quant": "BF16",
+   "mean_kld": 0.000108,
+   "same_top_pct": 99.608,
+   "ppl_ratio": 1.000498,
+   "sec_per_pass": 6.96,
+   "log": "results/logs/kld-diag-gpu-BF16.log"
+  },
+  {
+   "run": "Vulkan(f16 on) Q8_0 vs base CPU",
+   "base": "Qwen3-1.7B-BF16-cpu.kld",
+   "backend": "Vulkan f16 on",
+   "quant": "Q8_0",
+   "mean_kld": 0.005108,
+   "same_top_pct": 89.02,
+   "ppl_ratio": 1.007582,
+   "sec_per_pass": 6.66,
+   "log": "results/logs/kld-diag-gpu-Q8_0.log"
+  },
+  {
+   "run": "Vulkan(GGML_VK_DISABLE_F16=1) Q8_0 vs base CPU",
+   "base": "Qwen3-1.7B-BF16-cpu.kld",
+   "backend": "Vulkan f16 off",
+   "quant": "Q8_0",
+   "mean_kld": 0.001212,
+   "same_top_pct": 98.333,
+   "ppl_ratio": 1.001861,
+   "sec_per_pass": 12.35,
+   "log": "results/logs/kld-diag-gpu-nof16-Q8_0.log"
+  },
+  {
+   "run": "Vulkan(GGML_VK_DISABLE_F16=1) Q4_K_M vs base CPU",
+   "base": "Qwen3-1.7B-BF16-cpu.kld",
+   "backend": "Vulkan f16 off",
+   "quant": "Q4_K_M",
+   "mean_kld": 0.018005,
+   "same_top_pct": 91.176,
+   "ppl_ratio": 1.014156,
+   "sec_per_pass": 12.29,
+   "log": "results/logs/kld-diag-gpu-nof16-Q4_K_M.log"
+  }
+ ]
+}

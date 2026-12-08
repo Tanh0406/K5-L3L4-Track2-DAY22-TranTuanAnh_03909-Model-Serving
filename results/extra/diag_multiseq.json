@@ -1,0 +1,672 @@
+{
+ "engine": "llama.cpp version: 1.1.1-dev (build 12977, commit 1579b0254) built with Clang 22.1.8 for Windows x86_64",
+ "model": "Qwen3-1.7B-Q4_K_M.gguf",
+ "np": 2,
+ "ctx": 8192,
+ "configs": [
+  {
+   "name": "f16 off (GGML_VK_DISABLE_F16=1), -fa auto",
+   "env": {
+    "GGML_VK_DISABLE_F16": "1"
+   },
+   "extra": [],
+   "argv": [
+    "llama-server.exe",
+    "-m",
+    "models/Qwen3-1.7B-Q4_K_M.gguf",
+    "-c",
+    "8192",
+    "-np",
+    "2",
+    "--port",
+    "8793",
+    "--host",
+    "127.0.0.1",
+    "--no-webui"
+   ],
+   "one_by_one": {
+    "prompt_ms_median": 210.7975,
+    "prompt_n_median": 42.5,
+    "cache_n_median": 2990.0,
+    "rows": [
+     {
+      "prompt_n": 42,
+      "cache_n": 2986,
+      "prompt_ms": 290.81,
+      "ttft_s": 0.8514691000018502
+     },
+     {
+      "prompt_n": 49,
+      "cache_n": 2990,
+      "prompt_ms": 247.648,
+      "ttft_s": 0.2767356000113068
+     },
+     {
+      "prompt_n": 48,
+      "cache_n": 2989,
+      "prompt_ms": 233.347,
+      "ttft_s": 0.26307489999453537
+     },
+     {
+      "prompt_n": 47,
+      "cache_n": 2992,
+      "prompt_ms": 227.774,
+      "ttft_s": 0.2568027999950573
+     },
+     {
+      "prompt_n": 37,
+      "cache_n": 2990,
+      "prompt_ms": 186.963,
+      "ttft_s": 0.19362509998609312
+     },
+     {
+      "prompt_n": 40,
+      "cache_n": 2992,
+      "prompt_ms": 188.711,
+      "ttft_s": 0.19543410000915173
+     },
+     {
+      "prompt_n": 43,
+      "cache_n": 2987,
+      "prompt_ms": 188.89,
+      "ttft_s": 0.2871688000013819
+     },
+     {
+      "prompt_n": 39,
+      "cache_n": 2990,
+      "prompt_ms": 193.821,
+      "ttft_s": 0.20040240000525955
+     }
+    ]
+   },
+   "together": {
+    "prompt_ms_median": 966.181,
+    "prompt_n_median": 48.5,
+    "cache_n_median": 2989.0,
+    "rows": [
+     {
+      "prompt_n": 39,
+      "cache_n": 2989,
+      "prompt_ms": 1074.484,
+      "ttft_s": 1.2579035999951884
+     },
+     {
+      "prompt_n": 50,
+      "cache_n": 2989,
+      "prompt_ms": 1073.98,
+      "ttft_s": 1.2574354999960633
+     },
+     {
+      "prompt_n": 39,
+      "cache_n": 2989,
+      "prompt_ms": 1025.976,
+      "ttft_s": 1.1245287999918219
+     },
+     {
+      "prompt_n": 59,
+      "cache_n": 2989,
+      "prompt_ms": 1025.632,
+      "ttft_s": 1.124297900008969
+     },
+     {
+      "prompt_n": 43,
+      "cache_n": 2990,
+      "prompt_ms": 906.73,
+      "ttft_s": 1.0149056000082055
+     },
+     {
+      "prompt_n": 47,
+      "cache_n": 2990,
+      "prompt_ms": 906.18,
+      "ttft_s": 1.0143213999981526
+     },
+     {
+      "prompt_n": 51,
+      "cache_n": 2990,
+      "prompt_ms": 886.931,
+      "ttft_s": 1.3041344999946887
+     },
+     {
+      "prompt_n": 52,
+      "cache_n": 2987,
+      "prompt_ms": 887.121,
+      "ttft_s": 1.3047671999956947
+     }
+    ]
+   }
+  },
+  {
+   "name": "f16 off, -fa off",
+   "env": {
+    "GGML_VK_DISABLE_F16": "1"
+   },
+   "extra": [
+    "-fa",
+    "off"
+   ],
+   "argv": [
+    "llama-server.exe",
+    "-m",
+    "models/Qwen3-1.7B-Q4_K_M.gguf",
+    "-c",
+    "8192",
+    "-np",
+    "2",
+    "--port",
+    "8793",
+    "--host",
+    "127.0.0.1",
+    "--no-webui",
+    "-fa",
+    "off"
+   ],
+   "one_by_one": {
+    "prompt_ms_median": 197.0085,
+    "prompt_n_median": 42.5,
+    "cache_n_median": 2990.0,
+    "rows": [
+     {
+      "prompt_n": 42,
+      "cache_n": 2986,
+      "prompt_ms": 212.158,
+      "ttft_s": 0.39066180000372697
+     },
+     {
+      "prompt_n": 49,
+      "cache_n": 2990,
+      "prompt_ms": 198.415,
+      "ttft_s": 0.20523099999991246
+     },
+     {
+      "prompt_n": 48,
+      "cache_n": 2989,
+      "prompt_ms": 199.439,
+      "ttft_s": 0.206115699998918
+     },
+     {
+      "prompt_n": 47,
+      "cache_n": 2992,
+      "prompt_ms": 197.709,
+      "ttft_s": 0.20416140000452287
+     },
+     {
+      "prompt_n": 37,
+      "cache_n": 2990,
+      "prompt_ms": 193.432,
+      "ttft_s": 0.19956389999424573
+     },
+     {
+      "prompt_n": 40,
+      "cache_n": 2992,
+      "prompt_ms": 194.918,
+      "ttft_s": 0.20160519999626558
+     },
+     {
+      "prompt_n": 43,
+      "cache_n": 2987,
+      "prompt_ms": 196.308,
+      "ttft_s": 0.31239420000929385
+     },
+     {
+      "prompt_n": 39,
+      "cache_n": 2990,
+      "prompt_ms": 193.312,
+      "ttft_s": 0.2004082999919774
+     }
+    ]
+   },
+   "together": {
+    "prompt_ms_median": 986.8050000000001,
+    "prompt_n_median": 48.5,
+    "cache_n_median": 2989.0,
+    "rows": [
+     {
+      "prompt_n": 39,
+      "cache_n": 2989,
+      "prompt_ms": 1321.707,
+      "ttft_s": 1.533681600005366
+     },
+     {
+      "prompt_n": 50,
+      "cache_n": 2989,
+      "prompt_ms": 1321.952,
+      "ttft_s": 1.533724799999618
+     },
+     {
+      "prompt_n": 39,
+      "cache_n": 2989,
+      "prompt_ms": 1026.797,
+      "ttft_s": 1.1964726000005612
+     },
+     {
+      "prompt_n": 59,
+      "cache_n": 2989,
+      "prompt_ms": 1026.982,
+      "ttft_s": 1.1968692000082228
+     },
+     {
+      "prompt_n": 43,
+      "cache_n": 2990,
+      "prompt_ms": 946.48,
+      "ttft_s": 1.110765800010995
+     },
+     {
+      "prompt_n": 47,
+      "cache_n": 2990,
+      "prompt_ms": 946.813,
+      "ttft_s": 1.111251499998616
+     },
+     {
+      "prompt_n": 51,
+      "cache_n": 2990,
+      "prompt_ms": 885.683,
+      "ttft_s": 1.3260109000111697
+     },
+     {
+      "prompt_n": 52,
+      "cache_n": 2987,
+      "prompt_ms": 886.045,
+      "ttft_s": 1.3262642000045162
+     }
+    ]
+   }
+  },
+  {
+   "name": "f16 off, --kv-unified",
+   "env": {
+    "GGML_VK_DISABLE_F16": "1"
+   },
+   "extra": [
+    "--kv-unified"
+   ],
+   "argv": [
+    "llama-server.exe",
+    "-m",
+    "models/Qwen3-1.7B-Q4_K_M.gguf",
+    "-c",
+    "8192",
+    "-np",
+    "2",
+    "--port",
+    "8793",
+    "--host",
+    "127.0.0.1",
+    "--no-webui",
+    "--kv-unified"
+   ],
+   "one_by_one": {
+    "prompt_ms_median": 216.4805,
+    "prompt_n_median": 43.0,
+    "cache_n_median": 2990.0,
+    "rows": [
+     {
+      "prompt_n": 42,
+      "cache_n": 2986,
+      "prompt_ms": 231.878,
+      "ttft_s": 0.402937099992414
+     },
+     {
+      "prompt_n": 49,
+      "cache_n": 2990,
+      "prompt_ms": 253.478,
+      "ttft_s": 0.2593217000103323
+     },
+     {
+      "prompt_n": 48,
+      "cache_n": 2989,
+      "prompt_ms": 217.988,
+      "ttft_s": 0.22429149999516085
+     },
+     {
+      "prompt_n": 47,
+      "cache_n": 2992,
+      "prompt_ms": 216.106,
+      "ttft_s": 0.2219833999988623
+     },
+     {
+      "prompt_n": 37,
+      "cache_n": 2990,
+      "prompt_ms": 215.278,
+      "ttft_s": 0.22208839999802876
+     },
+     {
+      "prompt_n": 40,
+      "cache_n": 2992,
+      "prompt_ms": 216.171,
+      "ttft_s": 0.22171019999950659
+     },
+     {
+      "prompt_n": 44,
+      "cache_n": 2986,
+      "prompt_ms": 216.79,
+      "ttft_s": 0.22230929999204818
+     },
+     {
+      "prompt_n": 39,
+      "cache_n": 2990,
+      "prompt_ms": 214.287,
+      "ttft_s": 0.22045709998928942
+     }
+    ]
+   },
+   "together": {
+    "prompt_ms_median": 970.186,
+    "prompt_n_median": 50.0,
+    "cache_n_median": 2987.5,
+    "rows": [
+     {
+      "prompt_n": 42,
+      "cache_n": 2986,
+      "prompt_ms": 973.557,
+      "ttft_s": 1.065621600006125
+     },
+     {
+      "prompt_n": 53,
+      "cache_n": 2986,
+      "prompt_ms": 974.066,
+      "ttft_s": 1.0656350000062957
+     },
+     {
+      "prompt_n": 39,
+      "cache_n": 2989,
+      "prompt_ms": 966.815,
+      "ttft_s": 1.1767611999966903
+     },
+     {
+      "prompt_n": 59,
+      "cache_n": 2989,
+      "prompt_ms": 966.692,
+      "ttft_s": 1.1763348999957088
+     },
+     {
+      "prompt_n": 43,
+      "cache_n": 2990,
+      "prompt_ms": 934.253,
+      "ttft_s": 1.1194295000022976
+     },
+     {
+      "prompt_n": 47,
+      "cache_n": 2990,
+      "prompt_ms": 933.984,
+      "ttft_s": 1.1190085999987787
+     },
+     {
+      "prompt_n": 55,
+      "cache_n": 2986,
+      "prompt_ms": 974.158,
+      "ttft_s": 1.162831500012544
+     },
+     {
+      "prompt_n": 53,
+      "cache_n": 2986,
+      "prompt_ms": 974.057,
+      "ttft_s": 1.1626600000017788
+     }
+    ]
+   }
+  },
+  {
+   "name": "f16 on (mặc định), -fa auto",
+   "env": {},
+   "extra": [],
+   "argv": [
+    "llama-server.exe",
+    "-m",
+    "models/Qwen3-1.7B-Q4_K_M.gguf",
+    "-c",
+    "8192",
+    "-np",
+    "2",
+    "--port",
+    "8793",
+    "--host",
+    "127.0.0.1",
+    "--no-webui"
+   ],
+   "one_by_one": {
+    "prompt_ms_median": 372.436,
+    "prompt_n_median": 42.5,
+    "cache_n_median": 2990.0,
+    "rows": [
+     {
+      "prompt_n": 42,
+      "cache_n": 2986,
+      "prompt_ms": 408.465,
+      "ttft_s": 0.5975676000089152
+     },
+     {
+      "prompt_n": 49,
+      "cache_n": 2990,
+      "prompt_ms": 472.311,
+      "ttft_s": 0.4786729000043124
+     },
+     {
+      "prompt_n": 48,
+      "cache_n": 2989,
+      "prompt_ms": 371.929,
+      "ttft_s": 0.37789070000872016
+     },
+     {
+      "prompt_n": 47,
+      "cache_n": 2992,
+      "prompt_ms": 372.907,
+      "ttft_s": 0.3798409000009997
+     },
+     {
+      "prompt_n": 37,
+      "cache_n": 2990,
+      "prompt_ms": 371.965,
+      "ttft_s": 0.3791049999999814
+     },
+     {
+      "prompt_n": 40,
+      "cache_n": 2992,
+      "prompt_ms": 373.639,
+      "ttft_s": 0.3801175999979023
+     },
+     {
+      "prompt_n": 43,
+      "cache_n": 2987,
+      "prompt_ms": 370.606,
+      "ttft_s": 0.46961249999003485
+     },
+     {
+      "prompt_n": 39,
+      "cache_n": 2990,
+      "prompt_ms": 371.495,
+      "ttft_s": 0.37842629999795463
+     }
+    ]
+   },
+   "together": {
+    "prompt_ms_median": 1314.7959999999998,
+    "prompt_n_median": 48.5,
+    "cache_n_median": 2989.0,
+    "rows": [
+     {
+      "prompt_n": 39,
+      "cache_n": 2989,
+      "prompt_ms": 2850.414,
+      "ttft_s": 3.0319919000030495
+     },
+     {
+      "prompt_n": 50,
+      "cache_n": 2989,
+      "prompt_ms": 2850.466,
+      "ttft_s": 3.0321025000012014
+     },
+     {
+      "prompt_n": 39,
+      "cache_n": 2989,
+      "prompt_ms": 1245.042,
+      "ttft_s": 1.3480507000058424
+     },
+     {
+      "prompt_n": 59,
+      "cache_n": 2989,
+      "prompt_ms": 1244.858,
+      "ttft_s": 1.3478612000035355
+     },
+     {
+      "prompt_n": 43,
+      "cache_n": 2990,
+      "prompt_ms": 1384.755,
+      "ttft_s": 1.483581200009212
+     },
+     {
+      "prompt_n": 47,
+      "cache_n": 2990,
+      "prompt_ms": 1384.55,
+      "ttft_s": 1.4834066999901552
+     },
+     {
+      "prompt_n": 51,
+      "cache_n": 2990,
+      "prompt_ms": 1220.129,
+      "ttft_s": 1.5916215000033844
+     },
+     {
+      "prompt_n": 52,
+      "cache_n": 2987,
+      "prompt_ms": 1220.528,
+      "ttft_s": 1.5919950999959838
+     }
+    ]
+   }
+  },
+  {
+   "name": "f16 on, -fa off",
+   "env": {},
+   "extra": [
+    "-fa",
+    "off"
+   ],
+   "argv": [
+    "llama-server.exe",
+    "-m",
+    "models/Qwen3-1.7B-Q4_K_M.gguf",
+    "-c",
+    "8192",
+    "-np",
+    "2",
+    "--port",
+    "8793",
+    "--host",
+    "127.0.0.1",
+    "--no-webui",
+    "-fa",
+    "off"
+   ],
+   "one_by_one": {
+    "prompt_ms_median": 185.19,
+    "prompt_n_median": 42.5,
+    "cache_n_median": 2990.0,
+    "rows": [
+     {
+      "prompt_n": 42,
+      "cache_n": 2986,
+      "prompt_ms": 203.172,
+      "ttft_s": 0.40424889999849256
+     },
+     {
+      "prompt_n": 49,
+      "cache_n": 2990,
+      "prompt_ms": 185.224,
+      "ttft_s": 0.19185089999518823
+     },
+     {
+      "prompt_n": 48,
+      "cache_n": 2989,
+      "prompt_ms": 185.156,
+      "ttft_s": 0.19228439999278635
+     },
+     {
+      "prompt_n": 47,
+      "cache_n": 2992,
+      "prompt_ms": 186.692,
+      "ttft_s": 0.1932673999981489
+     },
+     {
+      "prompt_n": 37,
+      "cache_n": 2990,
+      "prompt_ms": 181.898,
+      "ttft_s": 0.1880780999927083
+     },
+     {
+      "prompt_n": 40,
+      "cache_n": 2992,
+      "prompt_ms": 183.651,
+      "ttft_s": 0.18948450000607409
+     },
+     {
+      "prompt_n": 43,
+      "cache_n": 2987,
+      "prompt_ms": 185.558,
+      "ttft_s": 0.30428219999885187
+     },
+     {
+      "prompt_n": 39,
+      "cache_n": 2990,
+      "prompt_ms": 182.955,
+      "ttft_s": 0.1887979000021005
+     }
+    ]
+   },
+   "together": {
+    "prompt_ms_median": 930.4290000000001,
+    "prompt_n_median": 48.0,
+    "cache_n_median": 2989.0,
+    "rows": [
+     {
+      "prompt_n": 39,
+      "cache_n": 2989,
+      "prompt_ms": 1296.301,
+      "ttft_s": 1.511788699994213
+     },
+     {
+      "prompt_n": 50,
+      "cache_n": 2989,
+      "prompt_ms": 1296.004,
+      "ttft_s": 1.5115406999975676
+     },
+     {
+      "prompt_n": 39,
+      "cache_n": 2989,
+      "prompt_ms": 760.849,
+      "ttft_s": 0.8818841000029352
+     },
+     {
+      "prompt_n": 59,
+      "cache_n": 2989,
+      "prompt_ms": 760.568,
+      "ttft_s": 0.8815477000025567
+     },
+     {
+      "prompt_n": 43,
+      "cache_n": 2990,
+      "prompt_ms": 686.005,
+      "ttft_s": 0.8117184000002453
+     },
+     {
+      "prompt_n": 47,
+      "cache_n": 2990,
+      "prompt_ms": 686.249,
+      "ttft_s": 0.8119319999968866
+     },
+     {
+      "prompt_n": 54,
+      "cache_n": 2987,
+      "prompt_ms": 1100.253,
+      "ttft_s": 1.5749411000142572
+     },
+     {
+      "prompt_n": 49,
+      "cache_n": 2990,
+      "prompt_ms": 1100.009,
+      "ttft_s": 1.5749362999922596
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.05,
+ "min_same_top_pct": 90,
+ "max_vi_drop_pts": 5,
+ "why": "Trợ lý Vận hành đọc số đơn, biển số, giờ hẹn nên một token đầu khác là một câu trả lời sai: muốn bản quant giữ ≥ 90 % token đầu và mean KLD ≤ 0,05 so với BF16; với 30 task tiếng Việt mỗi câu là 3,3 điểm %, nên cho phép tụt tối đa 5 điểm (một câu, mức nhiễu) so với bản lớn nhất (BF16), tụt 2 câu trở lên là trượt."
 }

@@ -35,6 +35,14 @@ def machine() -> dict:
             gpu = subprocess.run(["nvidia-smi", "--query-gpu=name,memory.total", "--format=csv,noheader"], capture_output=True, text=True)
             if gpu.returncode == 0 and gpu.stdout.strip():
                 info["gpu"] = gpu.stdout.strip().splitlines()[0]
+        elif platform.system() == "Windows":
+            ps = lambda q: subprocess.run(["powershell", "-NoProfile", "-Command", q], capture_output=True, text=True).stdout.strip()  # noqa: E731
+            info["chip"] = ps("(Get-CimInstance Win32_Processor).Name")
+            info["ram_gb"] = round(int(ps("(Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory")) / 2**30)
+            gpu = subprocess.run(["nvidia-smi", "--query-gpu=name,memory.total,driver_version", "--format=csv,noheader"],
+                                 capture_output=True, text=True)
+            if gpu.returncode == 0 and gpu.stdout.strip():
+                info["gpu"] = gpu.stdout.strip().splitlines()[0]
         else:
             info["chip"] = platform.processor()
     except Exception:  # noqa: BLE001 - metadata is best effort
@@ -43,7 +51,9 @@ def machine() -> dict:
 
 
 def stamp(engine: str, **extra) -> dict:
-    return {"created": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "engine": engine, "machine": machine(), **extra}
+    # backend switches set through the environment (e.g. GGML_VK_DISABLE_F16) change the numbers: record them too
+    env = {k: v for k, v in os.environ.items() if k.startswith(("GGML_", "LLAMA_ARG_"))}
+    return {"created": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "engine": engine, "machine": machine(), "env": env, **extra}
 
 
 def save(name: str, data: dict) -> Path:
